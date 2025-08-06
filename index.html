@@ -3,9 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Document</title>
 </head>
 <body>
+    <!--ENCABEZADO-->
+    <header>
+    <h1>Rincón del Sabor</h1>
+  </header>
+    <!--PANTALLA PRINCIPAL-->
+
+  <main>
+    <section id="menu" class="menu"></section>
+    <!--CARRITO-->
+
+    <section class="carrito">
+      <h2>Carrito</h2>
+      <ul id="carrito-lista"></ul>
+      <p>Total: $<span id="total">0</span></p>
+      <button id="finalizar">Finalizar compra</button>
+    </section>
+  </main>
     <script src="app.js"></script>
 </body>
 </html>
